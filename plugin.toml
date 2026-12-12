@@ -1,0 +1,15 @@
+schema = 1
+id = "tern-session-hub"
+name = "Session Hub"
+version = "0.1.0"
+description = "Create and switch Tern sessions, and see every session's live agents in one panel."
+icon = "layers"
+host = "host.luau"
+window = "window.luau"
+styles = ["panel.css"]
+
+[[blocks]]
+id = "panel"
+title = "Session Hub"
+icon = "layers"
+palette = false

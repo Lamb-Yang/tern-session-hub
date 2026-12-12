@@ -1,0 +1,39 @@
+[data-role='sh-head'] {
+	padding: 2px 4px 8px;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+[data-role='sh-group'] {
+	padding: 12px 6px 4px;
+}
+
+[data-role='sh-row'],
+[data-role='sh-row-on'] {
+	padding: 5px 8px;
+	border-radius: 6px;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+[data-role='sh-row']:hover {
+	background: rgba(128, 128, 128, 0.12);
+}
+
+[data-role='sh-row-on'] {
+	background: rgba(128, 128, 128, 0.16);
+	border-left: 2px solid var(--accent-fill);
+	padding-left: 6px;
+}
+
+[data-role='sh-model'] {
+	opacity: 0.72;
+}
+
+[data-role='sh-tab'] {
+	padding-left: 6px;
+	opacity: 0.8;
+}
+
+[data-role='sh-empty'] {
+	padding: 24px 12px;
+}
